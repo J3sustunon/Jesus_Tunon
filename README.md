@@ -24,9 +24,9 @@ I love the challenge of organizing massive amounts of data into clean, reliable 
 - Jupyter Notebooks
 
 **Cloud Platforms:**
-- AWS (Lambda, S3, working toward certification)
+- AWS (AWS CLF-02 certified, Lambda, S3, Glue)
 - Azure (IaaS, SaaS, PaaS concepts)
-- Snowflake (data warehousing basics)
+- Snowflake\ Databricks (data warehousing basics)
 
 **Data & Analytics:**
 - ETL/ELT pipeline design
@@ -38,7 +38,7 @@ I love the challenge of organizing massive amounts of data into clean, reliable 
 - Terminal/command line proficiency
 - Git version control (hands-on practice)
 - Docker and containerization
-- Apache Airflow orchestration
+- AWS Glue workflows
 - Production deployment patterns
 
 ---
@@ -68,4 +68,4 @@ Focus: Data Engineering, Data Science, Cloud Computing, Machine Learning
 
 ---
 
-*Portfolio actively maintained | Last updated: November 21, 2024*
+*Portfolio actively maintained | Last updated: March 19, 2026*
